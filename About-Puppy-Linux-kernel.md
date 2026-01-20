@@ -14,4 +14,4 @@ Puppy Linux kernel is a linux kernel used on puppy linux distributions.
 > * VESA driver
 > * FBDEV driver
 > * ACPI driver
-4. Its kernel modules are stored in squashfs image file as module. Which is processed by the Puppy Linux initrd init script.
+4. Its kernel modules are not included on the initrd, instead it was stored in squashfs image file as module. Which is search and processed by the Puppy Linux initrd during boot process.
