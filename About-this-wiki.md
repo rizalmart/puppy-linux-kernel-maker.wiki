@@ -7,6 +7,7 @@ Puppy Linux is a collection of multiple Linux distributions, built on the same s
 Those shared principles are here as follows:
 >
 * Fixed initrd. No kernel modules inside the initrd.
+* Kernel modules must store in disk image.
 * Compact size.
 * Lightweight and less ram usage.
 * Fully modular.
