@@ -1,8 +1,8 @@
 This wiki provides some information needed by Puppy Linux and its kernel
 
-### What is Puppy Linux
+### What is Puppy Linux?
 
-Puppy Linux is a collection of multiple Linux distributions, built on the same shared principles (source: puppylinux.com)
+Puppy Linux is a collection of multiple Linux distributions, built on the same shared principles (source: [puppylinux.com](https://puppylinux-woof-ce.github.io/))
 
 Those shared principles are here as follows:
 >
