@@ -1,1 +1,16 @@
 This wiki provides some information needed by Puppy Linux and its kernel
+
+### What is Puppy Linux
+
+Puppy Linux is a collection of multiple Linux distributions, built on the same shared principles (source: puppylinux.com)
+
+Those shared principles are here as follows:
+>
+* Fixed initrd. No kernel modules inside the initrd.
+* Compact size.
+* Lightweight and less ram usage.
+* Fully modular.
+* Uses layered filesystem as root filesystem.
+* Uses disk image or folder in a linux partition as session persistence.
+* Uses frugal installation as primary method of linux installation.
+* Able to load the whole system in ram if possible.
