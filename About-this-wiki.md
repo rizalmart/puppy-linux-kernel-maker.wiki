@@ -1,4 +1,4 @@
-This wiki provides some information needed by Puppy Linux and its kernel
+This wiki provides quick information needed by Puppy Linux and its kernel
 
 ### What is Puppy Linux?
 
